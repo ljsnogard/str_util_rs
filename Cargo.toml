@@ -1,0 +1,7 @@
+[workspace]
+members = [
+    "abs_str",
+    "nouri",
+    "matchit_route",
+]
+resolver = "3"
