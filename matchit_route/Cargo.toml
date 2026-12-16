@@ -4,7 +4,7 @@ version = "0.9.2"
 edition = "2024"
 
 description = "A no_std, bumpalo-backed URL router forked from matchit 0.9.2."
-repository = "https://gitee.com/lino_snsalias/matchit_route"
+repository = "https://github.com/ljsnogard/str_util_rs"
 keywords = ["router", "path", "tree", "match", "url", "no_std"]
 categories = ["network-programming", "algorithms", "no-std"]
 
